@@ -3,7 +3,7 @@
 <img width="1680" height="1050" alt="Screenshot 2026-10-25 at 10 31 04 AM" src="https://github.com/user-attachments/assets/9b6abb7e-e80e-464b-b5b1-0c25aff508a2" />
 <img width="1680" height="1050" alt="Screenshot 2026-10-25 at 10 31 10 AM" src="https://github.com/user-attachments/assets/2890d251-c033-4cf4-b7e5-dd5e6f601902" />
 
-<img width="1680" height="1050" alt="555 Pocket Piano EasyEDA Schematic" src="[PASTE_YOUR_GITHUB_IMAGE_URL_HERE](https://github.com/user-attachments/assets/438c5d4b-41b0-4856-938f-d057386d1766)" />
+<img width="1680" height="1050" alt="555 Pocket Piano EasyEDA Schematic" src="https://github.com/user-attachments/assets/438c5d4b-41b0-4856-938f-d057386d1766" />
 
 *Figure 2: EasyEDA circuit schematic.
 
